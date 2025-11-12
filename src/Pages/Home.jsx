@@ -26,7 +26,9 @@ console.log("api values",apivalue);
   return (
     <div className='main'>
 {apivalue?.map((li)=>(
-<Link to={`/Menu/${li.strCategory}`}> <div className='sub'>
+<Link to={`/Menu/${li.strCategory}`}> 
+
+  <div className='sub'>
   <img src={li.strCategoryThumb} alt="" />
   <h3>{li.strCategory}</h3>
   </div>

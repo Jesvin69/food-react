@@ -13,7 +13,7 @@ function Detailpage() {
 
  async function display(){
   const res=await axios.get(`https://www.themealdb.com/api/json/v1/1/lookup.php?i=${a.id}`)
-  console.log("-------------------",res.data.meals);
+  console.log(res.data.meals);
   setState(res.data.meals)
   }
 
